@@ -1,6 +1,3 @@
-Certainly! Below is a detailed slide that covers the GitHub Wiki feature, focusing on its purpose, benefits, and key functionalities. This slide is designed to provide a thorough introduction to GitHub Wikis and how they can be utilized for project documentation.
-
----
 
 **Slide: Leveraging GitHub Wiki for Project Documentation**
 
